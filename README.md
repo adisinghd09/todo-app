@@ -9,7 +9,7 @@ No JavaScript is used in this project.
 
 ## Features
 - Fully responsive layout
-- Pure HTML & CSS (no JS)
+- Pure HTML & CSS 
 - Clean and minimal UI design
 - Easy to customize
 
